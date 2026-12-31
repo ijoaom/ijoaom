@@ -96,6 +96,8 @@ Minha trajetória combina conhecimentos técnicos, visão de negócio e particip
 
 ---
 
+
+
 ## 📫 Vamos nos conectar?
 
 Estou sempre aberto a trocar experiências, aprender coisas novas e colaborar em projetos interessantes.
@@ -113,6 +115,13 @@ Estou sempre aberto a trocar experiências, aprender coisas novas e colaborar em
 **"Construindo soluções, aprendendo continuamente e transformando ideias em código."**
 
 \</div>
+
+<div align="center">
+
+
+📧 E-mail: joaosilva.http@gmail.com
+
+</div>
 
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:2389D7,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2389D7,100:0D1117\&height=100\&section=footer)"/>
 
